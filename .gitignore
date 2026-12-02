@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.xlsx
+*.csv
+!data/products.csv
+.DS_Store
+ollama_acceptance_results.json

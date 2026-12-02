@@ -1,0 +1,31 @@
+product_id,product_name,aliases,selling_unit,price
+P01,Cooking Oil,"oil,cooking oil",bottle,520
+P02,Ghee,"ghee",pack,590
+P03,Sugar,"cheeni,chini,sugar",kg,160
+P04,Basmati Rice,"chawal,rice,basmati rice",kg,320
+P05,Flour,"atta,aata,flour",bag,1450
+P06,Tapal Tea,"tapal,tapal chai,tapal tea",pack,550
+P07,Lipton Tea,"lipton,lipton chai,lipton tea",pack,610
+P08,Salt,"namak,salt",pack,100
+P09,Red Chili Powder,"lal mirch,red chili powder,red chilli powder",pack,180
+P10,Turmeric Powder,"haldi,turmeric powder",pack,150
+P11,Coriander Powder,"dhania powder,coriander powder",pack,160
+P12,Milk,"doodh,milk,milk cartons",carton,290
+P13,Yogurt,"dahi,yogurt,yogurt tubs",tub,360
+P14,Eggs,"anda,anday,eggs",dozen,350
+P15,Bread,"double roti,bread,bread loaves",loaf,180
+P16,Chana Dal,"chana dal,chana daal",kg,280
+P17,Masoor Dal,"masoor dal,masoor daal",kg,310
+P18,Moong Dal,"moong dal,moong daal",kg,390
+P19,Chickpeas,"safed chana,choley,chickpeas",kg,300
+P20,Black Pepper,"kali mirch,black pepper",pack,250
+P21,Lux Soap,"lux,lux soap,lux soap bars",bar,140
+P22,Surf Detergent,"surf,detergent,surf detergent",pack,480
+P23,Dishwash Liquid,"dishwash,bartan liquid,dishwash liquid",bottle,260
+P24,Sunsilk Shampoo,"sunsilk,sunsilk shampoo",bottle,420
+P25,Colgate Toothpaste,"colgate,toothpaste,colgate toothpaste",tube,350
+P26,Sooper Biscuits,"sooper,sooper biscuits",pack,240
+P27,Mineral Water,"mineral water",bottle,110
+P28,Cola Drink,"cola,soft drink,cola drink",bottle,180
+P29,Jam,"jam",jar,390
+P30,Ketchup,"ketchup",bottle,320

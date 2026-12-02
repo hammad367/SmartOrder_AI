@@ -1,0 +1,262 @@
+[
+  {
+    "id": "TC01",
+    "category": "English",
+    "customer": "Ahmed",
+    "message": "Please send 2 bottles of cooking oil, 3 kg sugar, and 1 pack of Tapal tea for Ahmed.",
+    "expected_items": [
+      {"product_id": "P01", "quantity": 2, "unit": "bottle", "status": "matched"},
+      {"product_id": "P03", "quantity": 3, "unit": "kg", "status": "matched"},
+      {"product_id": "P06", "quantity": 1, "unit": "pack", "status": "matched"}
+    ],
+    "expected_total": 2070,
+    "has_issues": false
+  },
+  {
+    "id": "TC02",
+    "category": "English",
+    "customer": "Bilal",
+    "message": "Deliver 4 kg basmati rice, 2 bags of atta (10 kg each), and 1 dozen eggs to Bilal.",
+    "expected_items": [
+      {"product_id": "P04", "quantity": 4, "unit": "kg", "status": "matched"},
+      {"product_id": "P05", "quantity": 2, "unit": "bag", "status": "matched"},
+      {"product_id": "P14", "quantity": 1, "unit": "dozen", "status": "matched"}
+    ],
+    "expected_total": 4530,
+    "has_issues": false
+  },
+  {
+    "id": "TC03",
+    "category": "English",
+    "customer": "Sana",
+    "message": "For Sana, send 2 packs of salt, 1 pack of red chilli powder, and 2 packs of turmeric powder.",
+    "expected_items": [
+      {"product_id": "P08", "quantity": 2, "unit": "pack", "status": "matched"},
+      {"product_id": "P09", "quantity": 1, "unit": "pack", "status": "matched"},
+      {"product_id": "P10", "quantity": 2, "unit": "pack", "status": "matched"}
+    ],
+    "expected_total": 680,
+    "has_issues": false
+  },
+  {
+    "id": "TC04",
+    "category": "English",
+    "customer": "Usman",
+    "message": "Usman needs 3 one-litre milk cartons, 2 one-kilo yogurt tubs, and 2 bread loaves.",
+    "expected_items": [
+      {"product_id": "P12", "quantity": 3, "unit": "carton", "status": "matched"},
+      {"product_id": "P13", "quantity": 2, "unit": "tub", "status": "matched"},
+      {"product_id": "P15", "quantity": 2, "unit": "loaf", "status": "matched"}
+    ],
+    "expected_total": 1950,
+    "has_issues": false
+  },
+  {
+    "id": "TC05",
+    "category": "Roman Urdu",
+    "customer": "Ahmed",
+    "message": "Ahmed bhai ko 2 kilo cheeni, 1 kilo chawal aur 1 dozen anday bhej dein.",
+    "expected_items": [
+      {"product_id": "P03", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P04", "quantity": 1, "unit": "kg", "status": "matched"},
+      {"product_id": "P14", "quantity": 1, "unit": "dozen", "status": "matched"}
+    ],
+    "expected_total": 990,
+    "has_issues": false
+  },
+  {
+    "id": "TC06",
+    "category": "Roman Urdu",
+    "customer": "Bilal",
+    "message": "Bilal ke liye 2 kilo chana daal, 1 kilo masoor daal aur 1 kilo moong daal bhejna.",
+    "expected_items": [
+      {"product_id": "P16", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P17", "quantity": 1, "unit": "kg", "status": "matched"},
+      {"product_id": "P18", "quantity": 1, "unit": "kg", "status": "matched"}
+    ],
+    "expected_total": 1260,
+    "has_issues": false
+  },
+  {
+    "id": "TC07",
+    "category": "Roman Urdu",
+    "customer": "Sana",
+    "message": "Sana ko 2 packet namak, 1 packet haldi aur 1 packet lal mirch dena.",
+    "expected_items": [
+      {"product_id": "P08", "quantity": 2, "unit": "pack", "status": "matched"},
+      {"product_id": "P10", "quantity": 1, "unit": "pack", "status": "matched"},
+      {"product_id": "P09", "quantity": 1, "unit": "pack", "status": "matched"}
+    ],
+    "expected_total": 530,
+    "has_issues": false
+  },
+  {
+    "id": "TC08",
+    "category": "Roman Urdu",
+    "customer": "Usman",
+    "message": "Usman ko 2 carton doodh, 1 tub dahi aur 2 double roti bhej dein.",
+    "expected_items": [
+      {"product_id": "P12", "quantity": 2, "unit": "carton", "status": "matched"},
+      {"product_id": "P13", "quantity": 1, "unit": "tub", "status": "matched"},
+      {"product_id": "P15", "quantity": 2, "unit": "loaf", "status": "matched"}
+    ],
+    "expected_total": 1300,
+    "has_issues": false
+  },
+  {
+    "id": "TC09",
+    "category": "Roman Urdu",
+    "customer": "Raza",
+    "message": "Raza bhai ko 1 packet kali mirch, 1 kilo cheeni aur 2 dozen anday bhej dena.",
+    "expected_items": [
+      {"product_id": "P20", "quantity": 1, "unit": "pack", "status": "matched"},
+      {"product_id": "P03", "quantity": 1, "unit": "kg", "status": "matched"},
+      {"product_id": "P14", "quantity": 2, "unit": "dozen", "status": "matched"}
+    ],
+    "expected_total": 1110,
+    "has_issues": false
+  },
+  {
+    "id": "TC10",
+    "category": "Mixed",
+    "customer": "Ayesha",
+    "message": "Ayesha ke liye 2 kg sugar, 1 packet Tapal chai aur 1 bottle ketchup please.",
+    "expected_items": [
+      {"product_id": "P03", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P06", "quantity": 1, "unit": "pack", "status": "matched"},
+      {"product_id": "P30", "quantity": 1, "unit": "bottle", "status": "matched"}
+    ],
+    "expected_total": 1190,
+    "has_issues": false
+  },
+  {
+    "id": "TC11",
+    "category": "Mixed",
+    "customer": "Hamza",
+    "message": "Hamza ko 1 kg chawal, 2 packs Surf detergent aur 1 Colgate toothpaste send kar dein.",
+    "expected_items": [
+      {"product_id": "P04", "quantity": 1, "unit": "kg", "status": "matched"},
+      {"product_id": "P22", "quantity": 2, "unit": "pack", "status": "matched"},
+      {"product_id": "P25", "quantity": 1, "unit": "tube", "status": "matched"}
+    ],
+    "expected_total": 1630,
+    "has_issues": false
+  },
+  {
+    "id": "TC12",
+    "category": "Mixed",
+    "customer": "Kamran",
+    "message": "Kamran ko 3 bottles mineral water, 2 kg chana dal and 1 jar jam bhej dein.",
+    "expected_items": [
+      {"product_id": "P27", "quantity": 3, "unit": "bottle", "status": "matched"},
+      {"product_id": "P16", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P29", "quantity": 1, "unit": "jar", "status": "matched"}
+    ],
+    "expected_total": 1280,
+    "has_issues": false
+  },
+  {
+    "id": "TC13",
+    "category": "Mixed",
+    "customer": "Nadia",
+    "message": "Nadia needs 1 bottle cooking oil, 2 tubs dahi aur 3 packs Sooper biscuits.",
+    "expected_items": [
+      {"product_id": "P01", "quantity": 1, "unit": "bottle", "status": "matched"},
+      {"product_id": "P13", "quantity": 2, "unit": "tub", "status": "matched"},
+      {"product_id": "P26", "quantity": 3, "unit": "pack", "status": "matched"}
+    ],
+    "expected_total": 1960,
+    "has_issues": false
+  },
+  {
+    "id": "TC14",
+    "category": "Abbreviations/Typos",
+    "customer": "Ali",
+    "message": "Ali: 2kg chini, 1 dz anday, 1 pkt Tapal.",
+    "expected_items": [
+      {"product_id": "P03", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P14", "quantity": 1, "unit": "dozen", "status": "matched"},
+      {"product_id": "P06", "quantity": 1, "unit": "pack", "status": "matched"}
+    ],
+    "expected_total": 1220,
+    "has_issues": false
+  },
+  {
+    "id": "TC15",
+    "category": "Abbreviations/Typos",
+    "customer": "Hina",
+    "message": "Hina ko 3kg chawl, 2 pkt namk, 1 bott ketchup.",
+    "expected_items": [
+      {"product_id": "P04", "quantity": 3, "unit": "kg", "status": "matched"},
+      {"product_id": "P08", "quantity": 2, "unit": "pack", "status": "matched"},
+      {"product_id": "P30", "quantity": 1, "unit": "bottle", "status": "matched"}
+    ],
+    "expected_total": 1480,
+    "has_issues": false
+  },
+  {
+    "id": "TC16",
+    "category": "Abbreviations/Typos",
+    "customer": "Fahad",
+    "message": "Fahad: 1 btl oil, 2kg masor dal, 1 pk sooper.",
+    "expected_items": [
+      {"product_id": "P01", "quantity": 1, "unit": "bottle", "status": "matched"},
+      {"product_id": "P17", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P26", "quantity": 1, "unit": "pack", "status": "matched"}
+    ],
+    "expected_total": 1380,
+    "has_issues": false
+  },
+  {
+    "id": "TC17",
+    "category": "No Punctuation",
+    "customer": "Asad",
+    "message": "Asad 2 kg sugar 1 dozen eggs 2 bread loaves",
+    "expected_items": [
+      {"product_id": "P03", "quantity": 2, "unit": "kg", "status": "matched"},
+      {"product_id": "P14", "quantity": 1, "unit": "dozen", "status": "matched"},
+      {"product_id": "P15", "quantity": 2, "unit": "loaf", "status": "matched"}
+    ],
+    "expected_total": 1030,
+    "has_issues": false
+  },
+  {
+    "id": "TC18",
+    "category": "No Punctuation",
+    "customer": "Mariam",
+    "message": "Mariam 1 pack Surf 2 cartons milk 3 kg rice",
+    "expected_items": [
+      {"product_id": "P22", "quantity": 1, "unit": "pack", "status": "matched"},
+      {"product_id": "P12", "quantity": 2, "unit": "carton", "status": "matched"},
+      {"product_id": "P04", "quantity": 3, "unit": "kg", "status": "matched"}
+    ],
+    "expected_total": 2020,
+    "has_issues": false
+  },
+  {
+    "id": "TC19",
+    "category": "Edge Case",
+    "customer": "Ahmed",
+    "message": "Ahmed: 2 bottles cooking oil, 5 cheeni, 1 pack chai.",
+    "expected_items": [
+      {"product_id": "P01", "quantity": 2, "unit": "bottle", "status": "matched"},
+      {"product_id": "P03", "quantity": 5, "unit": "", "status": "missing_unit"},
+      {"product_id": null, "quantity": 1, "unit": "pack", "status": "ambiguous"}
+    ],
+    "expected_total": null,
+    "has_issues": true
+  },
+  {
+    "id": "TC20",
+    "category": "Edge Case",
+    "customer": "Raza",
+    "message": "Raza: 2 cartons milk, 3 Lux soap bars, 1 cream.",
+    "expected_items": [
+      {"product_id": "P12", "quantity": 2, "unit": "carton", "status": "matched"},
+      {"product_id": "P21", "quantity": 3, "unit": "bar", "status": "matched"},
+      {"product_id": null, "quantity": 1, "unit": "", "status": "unknown"}
+    ],
+    "expected_total": null,
+    "has_issues": true
+  }
+]
